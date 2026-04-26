@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sejarah Pimpinan Cabang Aisyiyah Bumiayu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+        header {
+            background-color: #2c7a7b;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #225e5f;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .container {
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+            background-color: white;
+        }
+        h2 {
+            color: #2c7a7b;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #2c7a7b;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Pimpinan Cabang Aisyiyah Bumiayu</h1>
+    <p>Jejak Sejarah dan Perkembangan</p>
+</header>
+
+<nav>
+    <a href="#sejarah">Sejarah</a>
+    <a href="#tokoh">Tokoh</a>
+    <a href="#kegiatan">Kegiatan</a>
+</nav>
+
+<div class="container">
+
+    <section id="sejarah">
+        <h2>Sejarah Singkat</h2>
+        <p>
+            Pimpinan Cabang Aisyiyah Bumiayu merupakan bagian dari organisasi Aisyiyah
+            yang berfokus pada pemberdayaan perempuan dalam bidang pendidikan,
+            sosial, dan keagamaan.
+        </p>
+        <p>
+            Cabang ini berdiri pada tahun <b>[ISI TAHUN]</b> dan telah berperan aktif
+            dalam pembangunan masyarakat di wilayah Bumiayu.
+        </p>
+    </section>
+
+    <section id="tokoh">
+        <h2>Tokoh Penting</h2>
+        <ul>
+            <li>Nama Tokoh 1 - Periode</li>
+            <li>Nama Tokoh 2 - Periode</li>
+            <li>Nama Tokoh 3 - Periode</li>
+        </ul>
+    </section>
+
+    <section id="kegiatan">
+        <h2>Kegiatan Utama</h2>
+        <p>
+            Beberapa kegiatan yang dilakukan antara lain:
+        </p>
+        <ul>
+            <li>Pendidikan dan pengajian</li>
+            <li>Kegiatan sosial masyarakat</li>
+            <li>Pemberdayaan ekonomi perempuan</li>
+        </ul>
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Pimpinan Cabang Aisyiyah Bumiayu</p>
+</footer>
+
+</body>
+</html>
